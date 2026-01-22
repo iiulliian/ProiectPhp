@@ -1,0 +1,51 @@
+
+> build
+> vite build
+
+vite v7.3.1 building client environment for production...
+[plugin @laravel/vite-plugin-wayfinder] Types generated for actions, routes, form variants
+transforming...
+✓ 2510 modules transformed.
+✗ Build failed in 8.21s
+error during build:
+resources/js/layouts/auth/auth-simple-layout.tsx (5:9): "home" is not exported by "resources/js/routes/index.ts", imported by "resources/js/layouts/auth/auth-simple-layout.tsx".
+file: /Users/filichecodruta/Desktop/Iulian/ProiectPhp/resources/js/layouts/auth/auth-simple-layout.tsx:5:9
+
+3: 
+4: import AppLogoIcon from '@/components/app-logo-icon';
+5: import { home } from '@/routes';
+            ^
+6: 
+7: interface AuthLayoutProps {
+
+    at getRollupError (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/parseAst.js:401:41)
+    at error (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/parseAst.js:397:42)
+    at Module.error (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:17022:16)
+    at Module.traceVariable (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:17478:29)
+    at ModuleScope.findVariable (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:15141:39)
+    at FunctionScope.findVariable (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:5688:38)
+    at FunctionBodyScope.findVariable (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:5688:38)
+    at TrackingScope.findVariable (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:5688:38)
+    at BlockScope.findVariable (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:5688:38)
+    at Identifier.bind (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:5462:40)
+    at CallExpression.bind (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:2829:23)
+    at CallExpression.bind (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:12172:15)
+    at AssignmentExpression.bind (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:2829:23)
+    at ExpressionStatement.bind (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:2829:23)
+    at BlockStatement.bind (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:2825:28)
+    at IfStatement.bind (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:2829:23)
+    at BlockStatement.bind (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:2825:28)
+    at FunctionDeclaration.bind (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:2829:23)
+    at ExportDefaultDeclaration.bind (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:2829:23)
+    at ExportDefaultDeclaration.bind (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:6954:15)
+    at Program.bind (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:2825:28)
+    at Module.bindReferences (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:17001:18)
+    at Graph.sortModules (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:22862:20)
+    at Graph.build (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:22760:14)
+    at async file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:23451:13
+    at async catchUnfinishedHookActions (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:22921:16)
+    at async rollupInternal (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/rollup/dist/es/shared/node-entry.js:23446:5)
+    at async buildEnvironment (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/vite/dist/node/chunks/config.js:33541:12)
+    at async Object.build (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/vite/dist/node/chunks/config.js:33900:19)
+    at async Object.buildApp (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/vite/dist/node/chunks/config.js:33897:153)
+    at async CAC.<anonymous> (file:///Users/filichecodruta/Desktop/Iulian/ProiectPhp/node_modules/vite/dist/node/cli.js:629:3)
